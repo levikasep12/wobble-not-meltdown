@@ -1,15 +1,18 @@
-"""One calm 3 a.m. outage status line: a wobble, not a meltdown.
+"""One calm line for a 3 a.m. outage status page.
 
-Written for the make.fun bounty "The 3 A.M. Outage Status Page: One Calm Line".
-The program writes exactly one line to /output/entry.txt.
+Steadying instead of scary: what happened, what is safe, what is next.
+Running this program writes exactly one line to /output/entry.txt.
 """
 
 from pathlib import Path
 
-# Revised after a first read-aloud: tighter setup, same gate.
+# Gate: at most 140 characters — one steady breath of calm.
 LIMIT = 140
 
-LINE = "We're having a wobble, not a meltdown: engineers are on it, your data is safe, and the next update lands in 15 minutes."
+LINE = (
+    "We're having a wobble, not a meltdown: engineers are on it, "
+    "your data is safe, and the next update lands in 15 minutes."
+)
 
 
 def main() -> None:
