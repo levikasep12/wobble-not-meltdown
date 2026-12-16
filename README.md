@@ -18,6 +18,13 @@
 
 One calm 3 a.m. outage status line: a wobble, not a meltdown.
 
+## Why this line
+
+A good 3 a.m. status line does three jobs at once: it names the wobble
+without dramatising it, promises the data is safe, and commits to the
+next update time. Calm is a feature, and this line ships it.
+The program asserts the character gate before writing the line out.
+
 ## Run it
 
 ```sh
